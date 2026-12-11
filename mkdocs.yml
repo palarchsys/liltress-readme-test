@@ -1,8 +1,10 @@
-site_name: Liltress Docs Test
-site_description: Test de navigation MkDocs Material
+site_name: Liltress Workstation
+site_description: Documentation Liltress Workstation - Ubuntu 26.04+
 site_url: https://palarchsys.github.io/liltress-readme-test/
-repo_url: https://github.com/palarchsys/liltress-readme-test
-repo_name: palarchsys/liltress-readme-test
+repo_url: https://github.com/palarchsys/liltress-workstation
+repo_name: palarchsys/liltress-workstation
+
+docs_dir: doc/fr
 
 theme:
   name: material
@@ -16,6 +18,7 @@ theme:
     - navigation.tracking
     - navigation.path
     - content.code.copy
+    - content.action.edit
   palette:
     - scheme: slate
       primary: blue
@@ -33,18 +36,22 @@ theme:
     text: Roboto
     code: Roboto Mono
   icon:
-    logo: material/cat
+    logo: material/shield
+    repo: fontawesome/brands/github
 
 nav:
-  - Accueil: index.md
-  - Guide:
-    - Installation: guide/installation.md
-    - Configuration: guide/configuration.md
-    - Commandes: guide/commandes.md
-  - Référence:
-    - Fonctions: reference/fonctions.md
-    - Zones: reference/zones.md
-  - À propos: about.md
+  - Accueil: README.md
+  - Installation:
+    - Installation: install.md
+    - Configuration: configure.md
+  - Utilisation:
+    - Commandes: commands.md
+    - Fonctions disponibles: functions.md
+  - Sécurité & Services:
+    - Logiciels et services: software.md
+    - E-mails d'alerte: alerts.md
+    - Zones surveillées: zones.md
+    - VPN: vpn.md
 
 markdown_extensions:
   - admonition
@@ -54,6 +61,13 @@ markdown_extensions:
       anchor_linenums: true
   - toc:
       permalink: true
+  - attr_list
+  - md_in_html
 
 plugins:
   - search
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/palarchsys/liltress-workstation
