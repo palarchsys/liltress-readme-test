@@ -1,0 +1,59 @@
+site_name: Liltress Docs Test
+site_description: Test de navigation MkDocs Material
+site_url: https://palarchsys.github.io/liltress-readme-test/
+repo_url: https://github.com/palarchsys/liltress-readme-test
+repo_name: palarchsys/liltress-readme-test
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.instant
+    - navigation.tracking
+    - navigation.path
+    - content.code.copy
+  palette:
+    - scheme: slate
+      primary: blue
+      accent: cyan
+      toggle:
+        icon: material/brightness-4
+        name: Passer en mode clair
+    - scheme: default
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/brightness-7
+        name: Passer en mode sombre
+  font:
+    text: Roboto
+    code: Roboto Mono
+  icon:
+    logo: material/cat
+
+nav:
+  - Accueil: index.md
+  - Guide:
+    - Installation: guide/installation.md
+    - Configuration: guide/configuration.md
+    - Commandes: guide/commandes.md
+  - Référence:
+    - Fonctions: reference/fonctions.md
+    - Zones: reference/zones.md
+  - À propos: about.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - toc:
+      permalink: true
+
+plugins:
+  - search
